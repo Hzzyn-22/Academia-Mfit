@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MFit Academia Monica Mendes | Mauá - SP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TOPO -->
+    <header id="topo">
+        <div class="marca">
+            <img class="logo" src="img/logo.jpg" alt="Logo MFit Academia">
+            <h1 class="name">MFit Academia</h1>
+        </div>
+
+        <nav>
+            <ul class="menu">
+                <li><a href="#foco">Seu Foco</a></li>
+                <li><a href="#horarios">Horários</a></li>
+                <li><a href="#contato">Localização</a></li>
+                <li><a href="https://wa.me/5511919196615?text=Ol%C3%A1!%20Quero%20agendar%20uma%20aula%20experimental%20na%20MFit." target="_blank">Aula Grátis</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO DIRETO + SELETOR RÁPIDO DE PLANO -->
+    <section class="conteudo">
+        <div class="textos">
+            <span class="badge-avaliacao">★ 4,8 no Google • Jardim São Gabriel, Mauá</span>
+            <h2 class="academia">TREINE PERTO DE CASA.</h2>
+            <p class="sub-academia">
+                Musculação completa, acompanhamento próximo e horários flexíveis para você começar hoje.
+            </p>
+
+            <div class="selos-rapidos">
+                <span> Vestiário com chuveiro</span>
+                <span> Cartão e aproximação</span>
+            </div>
+        </div>
+
+        <div class="divisoria"></div>
+
+        <!-- CARD INTERATIVO DE PLANOS -->
+        <div class="informacoes">
+            <div class="seletor-plano">
+                <button type="button" class="tab-plano ativo" onclick="selecionarPlano('anual', this)">Anual</button>
+                <button type="button" class="tab-plano" onclick="selecionarPlano('mensal', this)">Mensal / Outros</button>
+            </div>
+
+            <p id="plano-titulo" class="plano">PLANO ANUAL</p>
+            <p id="plano-preco" class="preco">R$ 55,00<small>/mês</small></p>
+            <p id="plano-sub" class="sub-preco">12x de R$ 55,00 no cartão.</p>
+
+            <a id="btn-plano-whats" class="butao" href="https://wa.me/5511919196615?text=Ol%C3%A1!%20Quero%20assinar%20o%20Plano%20Anual%20(12x%20de%20R$%2055,00)%20da%20MFit%20Academia." target="_blank">
+                <img class="whats" src="img/whats.png" alt="WhatsApp">
+                ASSINAR AGORA
+            </a>
+        </div>
+    </section>
+
+    <!-- SEÇÃO INTERATIVA COM IMAGENS: QUAL É O SEU OBJETIVO? -->
+    <section id="foco" class="secao">
+        <div class="container">
+            <span class="subtitulo-secao"></span>
+            <h2 class="titulo-secao">Toque no seu objetivo</h2>
+
+            <div class="grid-foco">
+                <!-- Card 1: Músculos -->
+                <div class="card-imagem ativo" onclick="selecionarObjetivo('musculos', this)">
+                    <img src="img/musculos.jpg" alt="Braço malhando musculação">
+                    <div class="card-overlay">
+                        <h3>Músculos & Força</h3>
+                        <p>Hipertrofia e evolução de carga com suporte na sala.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Treino -->
+                <div class="card-imagem" onclick="selecionarObjetivo('treino', this)">
+                    <img src="img/treino.jpg" alt="Mulher treinando na academia">
+                    <div class="card-overlay">
+                        <h3>Treino & Definição</h3>
+                        <p>Ficha personalizada para emagrecer e ganhar ritmo.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Saúde -->
+                <div class="card-imagem" onclick="selecionarObjetivo('saude', this)">
+                    <img src="img/saude.jpg" alt="Conversa sobre saúde e bem-estar">
+                    <div class="card-overlay">
+                        <h3>Saúde & Mente Leve</h3>
+                        <p>Ambiente acolhedor para aliviar o estresse e cuidar de você.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Barra dinâmica de resposta -->
+            <div class="painel-interativo">
+                <p id="texto-objetivo">
+                    <strong>Foco em Músculos:</strong> Treinos estruturados para ganho de massa e força com acompanhamento presencial.
+                </p>
+                <a id="link-objetivo" class="butao-compacto" href="https://wa.me/5511919196615?text=Ol%C3%A1!%20Meu%20objetivo%20%C3%A9%20ganhar%20m%C3%BAsculos%20e%20for%C3%A7a.%20Quero%20conhecer%20a%20MFit!" target="_blank">
+                    TREINAR COM ESSE FOCO →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- HORÁRIOS COMPACTOS -->
+    <section id="horarios" class="secao secao-escura">
+        <div class="container">
+            <div class="box-horarios">
+                <span class="subtitulo-secao">SEM ENROLAÇÃO</span>
+                <h2 class="titulo-secao">Horários de Funcionamento</h2>
+                <ul class="lista-horarios">
+                    <li><span>Segunda a Quinta</span> <strong>06h00 às 22h00</strong></li>
+                    <li><span>Sexta-feira</span> <strong>06h00 às 21h00</strong></li>
+                    <li><span>Sábado</span> <strong>09h00 às 13h00</strong></li>
+                    <li><span>Domingo</span> <strong>Fechado</strong></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ DIRETO -->
+    <footer id="contato" class="rodape">
+        <div class="container grid-rodape">
+            <div class="col-rodape">
+                <img class="logo" src="img/logo.jpg" alt="Logo MFit Academia">
+                <p>MFit Academia Monica Mendes • Mauá - SP</p>
+            </div>
+
+            <div class="col-rodape">
+                <h4>Contato Rápido</h4>
+                <p><a href="https://wa.me/5511919196615" target="_blank">WhatsApp: (11) 91919-6615</a></p>
+                <p><a href="https://www.instagram.com/academia_mfitt_/" target="_blank">Instagram: @academia_mfitt_</a></p>
+            </div>
+
+            <div class="col-rodape">
+                <h4>Onde Estamos</h4>
+                <p>R. Silvio Alves Araújo, 153 – Jd. São Gabriel, Mauá - SP</p>
+                <a class="link-mapa" href="https://www.google.com/maps/place/MFit+Academia+Monica+Mendes/@-23.6585501,-46.4271389,74m" target="_blank">
+                    Abrir no Google Maps →
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE WHATSAPP -->
+    <a class="whats-flutuante" href="https://wa.me/5511919196615?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20MFit%20Academia." target="_blank" aria-label="WhatsApp">
+        <img src="img/whats.png" alt="WhatsApp">
+    </a>
+
+    <!-- INTERATIVIDADE DO SITE -->
+    <script>
+        function selecionarPlano(tipo, botao) {
+            document.querySelectorAll('.tab-plano').forEach(btn => btn.classList.remove('ativo'));
+            botao.classList.add('ativo');
+
+            const titulo = document.getElementById('plano-titulo');
+            const preco = document.getElementById('plano-preco');
+            const sub = document.getElementById('plano-sub');
+            const link = document.getElementById('btn-plano-whats');
+
+            if (tipo === 'anual') {
+                titulo.textContent = 'PLANO ANUAL';
+                preco.innerHTML = 'R$ 55,00<small>/mês</small>';
+                sub.textContent = '12x de R$ 55,00 no cartão.';
+                link.href = 'https://wa.me/5511919196615?text=Ol%C3%A1!%20Quero%20assinar%20o%20Plano%20Anual%20(12x%20de%20R$%2055,00)%20da%20MFit%20Academia.';
+            } else {
+                titulo.textContent = 'MENSAL ';
+                preco.innerHTML = 'A partir de R$ 100,00<small>/mês</small>';
+                sub.textContent = 'Sem fidelidade • Cartão ou aproximação.';
+                link.href = 'https://wa.me/5511919196615?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20os%20valores%20dos%20planos%20Mensal%20e%20Semestral.';
+            }
+        }
+
+        function selecionarObjetivo(foco, card) {
+            document.querySelectorAll('.card-imagem').forEach(c => c.classList.remove('ativo'));
+            card.classList.add('ativo');
+
+            const texto = document.getElementById('texto-objetivo');
+            const link = document.getElementById('link-objetivo');
+
+            const opcoes = {
+                musculos: {
+                    html: '<strong>Foco em Músculos:</strong> Treinos estruturados para ganho de massa e força com acompanhamento presencial.',
+                    msg: 'Olá! Meu objetivo é ganhar músculos e força. Quero conhecer a MFit!'
+                },
+                treino: {
+                    html: '<strong>Foco em Treino & Definição:</strong> Rotina dinâmica para queimar calorias, definir o corpo e manter a constância.',
+                    msg: 'Olá! Quero começar a treinar para definição e condicionamento na MFit!'
+                },
+                saude: {
+                    html: '<strong>Foco em Saúde & Bem-Estar:</strong> Exercício físico como aliado da saúde mental, disposição e qualidade de vida.',
+                    msg: 'Olá! Busco treinar para cuidar da saúde e bem-estar. Gostaria de agendar uma visita!'
+                }
+            };
+
+            texto.innerHTML = opcoes[foco].html;
+            link.href = 'https://wa.me/5511919196615?text=' + encodeURIComponent(opcoes[foco].msg);
+        }
+    </script>
+
+</body>
+
+</html>
